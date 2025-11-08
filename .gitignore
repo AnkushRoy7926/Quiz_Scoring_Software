@@ -1,0 +1,13 @@
+/__main__.py
+/__pycache__
+/app.py
+/audience_display.py
+/export.py
+/faltu.xlsx
+/faltu2.xlsx
+/m.xlsx
+/presenter_view.py
+/scoring_logic.py
+/ui_components.py
+/utils.py
+/views.py
